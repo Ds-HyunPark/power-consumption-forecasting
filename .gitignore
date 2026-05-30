@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter / local notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Local data and generated artifacts
+data/*.csv
+df.csv
+df1.csv
+*.keras
+*.h5
+*.weights.h5
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
